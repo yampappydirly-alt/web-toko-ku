@@ -1,0 +1,43 @@
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.hero {
+  min-height: 90vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://placehold.co/1600x900/333/666?text=TokoKu") center / cover no-repeat;
+}
+
+.harga {
+  color: #dc3545;
+}
+
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+[data-bs-theme="dark"] body {
+  background-color: #121212;
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color: #1e1e1e !important;
+}
+
+[data-bs-theme="dark"] .card-footer.bg-white {
+  background-color: var(--bs-card-bg) !important;
+}
+
+[data-bs-theme="dark"] .harga {
+  color: #ff6b7a;
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport wajib agar tampilan responsif di HP -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TokoKu - Toko Online</title>
+
+  <!-- Bootstrap 5.3 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS buatan sendiri (dimuat setelah Bootstrap supaya bisa menimpa gaya Bootstrap) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#beranda">Toko<span class="text-warning">Ku</span></a>
+      <!-- Tombol hamburger untuk layar kecil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuUtama">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO / BANNER ================= -->
+  <header id="beranda" class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Belanja Mudah, Harga Murah</h1>
+      <p class="lead mb-4">Temukan berbagai produk pilihan dengan kualitas terbaik hanya di TokoKu.</p>
+      <a href="#produk" class="btn btn-warning btn-lg">Lihat Produk</a>
+    </div>
+  </header>
+
+  <!-- ================= KEUNGGULAN ================= -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <h5>🚚 Gratis Ongkir</h5>
+          <p class="text-muted mb-0">Untuk pembelian di atas Rp 200.000</p>
+        </div>
+        <div class="col-md-4">
+          <h5>✅ Produk Original</h5>
+          <p class="text-muted mb-0">Barang dijamin asli dan berkualitas</p>
+        </div>
+        <div class="col-md-4">
+          <h5>💬 Layanan 24 Jam</h5>
+          <p class="text-muted mb-0">Siap membantu kapan saja</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUK ================= -->
+  <section id="produk" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Produk Kami</h2>
+
+      <!-- row-cols: HP 1 kolom, tablet 2 kolom, laptop 3 kolom -->
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <!-- Produk 1 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="sepatu.jpg" class="card-img-top" alt="Sepatu Sneakers">
+            <div class="card-body">
+              <span class="badge bg-danger mb-2">Diskon 20%</span>
+              <h5 class="card-title">Sepatu Sneakers</h5>
+              <p class="card-text text-muted">Sepatu nyaman untuk kegiatan sehari-hari.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 250.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="tas.jpg" class="card-img-top" alt="Tas Ransel">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Baru</span>
+              <h5 class="card-title">Tas Ransel</h5>
+              <p class="card-text text-muted">Tas ransel keren clasik.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 180.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="jam.jpg" class="card-img-top" alt="Jam Tangan">
+            <div class="card-body">
+              <h5 class="card-title">Jam Tangan</h5>
+              <p class="card-text text-muted">Jam tangan modern dengan desain elegan.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 320.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="kaos.jpg" class="card-img-top" alt="Kaos Polos">
+            <div class="card-body">
+              <span class="badge bg-danger mb-2">Diskon 10%</span>
+              <h5 class="card-title">Kaos Polos</h5>
+              <p class="card-text text-muted">Bahan katun adem, cocok untuk semua suasana.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 75.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="Speaker.jpg" class="card-img-top" alt="Speaker">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Baru</span>
+              <h5 class="card-title">Speaker</h5>
+              <p class="card-text text-muted">Suara jernih dan bass mantap untuk musik favoritmu.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 210.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="topi.jpg" class="card-img-top" alt="Topi">
+            <div class="card-body">
+              <h5 class="card-title">Topi Distro</h5>
+              <p class="card-text text-muted">Topi distro keren.</p>
+              <p class="harga fw-bold fs-5 mb-0">Rp 55.000</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <a href="#kontak" class="btn btn-primary w-100">Beli Sekarang</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TENTANG KAMI ================= -->
+  <section id="tentang" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="tentang.png" class="img-fluid rounded shadow" alt="Tentang Kami">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold">Tentang TokoKu</h2>
+          <p>TokoKu adalah toko online yang menyediakan berbagai kebutuhan fashion dan aksesoris dengan harga
+            terjangkau. Kami berkomitmen memberikan pelayanan terbaik dan pengiriman cepat ke seluruh Indonesia.</p>
+          <ul>
+            <li>Produk berkualitas</li>
+            <li>Harga bersaing</li>
+            <li>Pengiriman cepat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KONTAK ================= -->
+  <section id="kontak" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Hubungi Kami</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <form>
+            <div class="mb-3">
+              <label for="nama" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="nama" placeholder="Nama lengkap">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="nama@email.com">
+            </div>
+            <div class="mb-3">
+              <label for="pesan" class="form-label">Pesan / Pesanan</label>
+              <textarea class="form-control" id="pesan" rows="4"
+                placeholder="Tulis pesan atau produk yang ingin dibeli"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Kirim</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="mb-1">&copy; 2026 TokoKu. Semua hak dilindungi.</p>
+      <small class="text-secondary">Jl.Trikora Wosi | 082198869853</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS (CDN) - diperlukan agar tombol hamburger navbar berfungsi -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
